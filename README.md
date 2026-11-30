@@ -32,3 +32,7 @@ tein tehtävät 1,2,3,4,5,6
 MODUULI 8
 
 tein tehtävät 1,2,3
+
+MODUULI 9 KERTAUSTEHTÄVÄT
+
+tein tehtävät 1,2,3,4,5, 6 tehtävä jäi kesken en kerennyt tekemään loppuun ennen palautusta
